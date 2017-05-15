@@ -2,7 +2,7 @@
 1. Full automated control of garden irrigation.
 * Including weather station and watering sensors
 * Excluding weather station and watering sensors
-2. Full manual control of garden irrigation.
+2. Full manual control of garden irrigation with disabled automatic mode. 
 * Including weather station and watering sensors
 * Excluding weather station and watering sensors
 3. Ability to set ongoing rules for irrigation branches
@@ -14,6 +14,7 @@ Phase 0:
 * System can be de/activated from Arduino(in case of alarm)
 * System can be de/activated from WEB(manual mode)
 ** Watering time is set to 5 minutes. To avoid over-irrigation 
+** Add window with time of irigation
 * Current branch's status is visible on UI for each branch
 
 Phase 1:
